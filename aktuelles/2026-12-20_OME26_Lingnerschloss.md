@@ -1,7 +1,7 @@
 ---
 title: Projektorchester Mitte Europa 26. (Orchester „Akkamerata e.V.“)
-Wann: 2026-11-22T17:00:00
-Wo: Vereinshaus Kreischa, Haußmannplatz 8, 01731 Kreischa
+Wann: 2026-12-20T16:00:00
+Wo: Lingnerschloss, Bautzner Str. 132, 01099 Dresden
 Kurz: „Begegnung“. Solisten und Musiker aus Tschechien, Polen und Sachsen (Orchester „Akkamerata e.V.“)
 ---
 
