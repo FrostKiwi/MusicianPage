@@ -1,10 +1,6 @@
 @use 'vars' as vars;
 
 .contact {
-	h2 {
-		padding-left: 16px;
-	}
-
 	width: 100%;
 
 	display: flex;
@@ -12,6 +8,10 @@
 
 	margin-top: 1rem;
 	margin-bottom: 1rem;
+
+	h2 {
+		padding-left: 16px;
+	}
 
 	.half {
 		flex-grow: 1;
